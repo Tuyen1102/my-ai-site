@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-03 11:00:11",
+    "updatedAt": "2026-12-04 08:00:21",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -12,11 +12,11 @@
     "NamHT": 2026,
     "ThangTu": 12,
     "ThangDen": 12,
-    "rowCount": 68,
-    "rawRowCount": 129,
-    "auditRowCount": 129,
-    "warningCount": 18,
-    "removedRowCount": 18,
+    "rowCount": 62,
+    "rawRowCount": 126,
+    "auditRowCount": 126,
+    "warningCount": 14,
+    "removedRowCount": 14,
     "formula": "TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat",
     "filters": [
       "Exclude UNMAPPED_OR_BLOCKED_KHO from main JSON",
@@ -53,11 +53,11 @@
       "MaThan": "B11C",
       "ma_than": "B11C",
       "sourceFix": "",
-      "TonDK": 917.16,
-      "NhapTK": 1029.0,
+      "TonDK": 757.86,
+      "NhapTK": 1545.0,
       "XuatTK": 1403.5,
-      "ton": 542.66,
-      "ttcoApp": 542.66,
+      "ton": 899.36,
+      "ttcoApp": 899.36,
       "MaKhoRawList": [
         "01"
       ],
@@ -79,11 +79,11 @@
       "MaThan": "11a.1",
       "ma_than": "11a.1",
       "sourceFix": "",
-      "TonDK": 41158.47,
+      "TonDK": 33806.7,
       "NhapTK": 23517.0,
       "XuatTK": 23855.0,
-      "ton": 40820.47,
-      "ttcoApp": 40820.47,
+      "ton": 33468.7,
+      "ttcoApp": 33468.7,
       "MaKhoRawList": [
         "71"
       ],
@@ -105,11 +105,11 @@
       "MaThan": "b11c",
       "ma_than": "b11c",
       "sourceFix": "",
-      "TonDK": 452.31,
+      "TonDK": 571.31,
       "NhapTK": 11.0,
       "XuatTK": 0.0,
-      "ton": 463.31,
-      "ttcoApp": 463.31,
+      "ton": 582.31,
+      "ttcoApp": 582.31,
       "MaKhoRawList": [
         "71"
       ],
@@ -131,11 +131,11 @@
       "MaThan": "5A.1",
       "ma_than": "5A.1",
       "sourceFix": "",
-      "TonDK": 1956.47,
+      "TonDK": -37.76,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 1956.47,
-      "ttcoApp": 1956.47,
+      "ton": -37.76,
+      "ttcoApp": -37.76,
       "MaKhoRawList": [
         "02"
       ],
@@ -157,11 +157,11 @@
       "MaThan": "b16.09",
       "ma_than": "b16.09",
       "sourceFix": "",
-      "TonDK": 1465.0,
+      "TonDK": 4441.0,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 1465.0,
-      "ttcoApp": 1465.0,
+      "ton": 4441.0,
+      "ttcoApp": 4441.0,
       "MaKhoRawList": [
         "72"
       ],
@@ -183,11 +183,11 @@
       "MaThan": "00",
       "ma_than": "00",
       "sourceFix": "",
-      "TonDK": 646.42,
+      "TonDK": 2.48,
       "NhapTK": 7744.94,
       "XuatTK": 7744.0,
-      "ton": 647.36,
-      "ttcoApp": 647.36,
+      "ton": 3.42,
+      "ttcoApp": 3.42,
       "MaKhoRawList": [
         "72"
       ],
@@ -209,11 +209,11 @@
       "MaThan": "B5.01",
       "ma_than": "B5.01",
       "sourceFix": "",
-      "TonDK": 450.47,
+      "TonDK": 274.17,
       "NhapTK": 170.0,
       "XuatTK": 152.48,
-      "ton": 467.99,
-      "ttcoApp": 467.99,
+      "ton": 291.69,
+      "ttcoApp": 291.69,
       "MaKhoRawList": [
         "72"
       ],
@@ -235,11 +235,11 @@
       "MaThan": "4a.1",
       "ma_than": "4a.1",
       "sourceFix": "",
-      "TonDK": 9870.52,
-      "NhapTK": 656.0,
+      "TonDK": 237.92,
+      "NhapTK": 1161.0,
       "XuatTK": 246.5,
-      "ton": 10280.02,
-      "ttcoApp": 10280.02,
+      "ton": 1152.42,
+      "ttcoApp": 1152.42,
       "MaKhoRawList": [
         "03"
       ],
@@ -257,20 +257,20 @@
       "khoCode": "Kho 4",
       "rawKhoCode": "04",
       "sourceKhoCode": "04",
-      "coalCode": "4a.1",
-      "MaThan": "4a.1",
-      "ma_than": "4a.1",
+      "coalCode": "4A.1",
+      "MaThan": "4A.1",
+      "ma_than": "4A.1",
       "sourceFix": "",
-      "TonDK": 11909.56,
+      "TonDK": 13437.56,
       "NhapTK": 358.0,
       "XuatTK": 1321.6,
-      "ton": 10945.96,
-      "ttcoApp": 10945.96,
+      "ton": 12473.96,
+      "ttcoApp": 12473.96,
       "MaKhoRawList": [
         "04"
       ],
       "MaThanList": [
-        "4a.1"
+        "4A.1"
       ],
       "TenThanGocList": [
         "Cục 4a.1 (Ak 4,00 - 7,00%)"
@@ -287,11 +287,11 @@
       "MaThan": "4A.2",
       "ma_than": "4A.2",
       "sourceFix": "",
-      "TonDK": 9934.95,
+      "TonDK": 10722.15,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 9934.95,
-      "ttcoApp": 9934.95,
+      "ton": 10722.15,
+      "ttcoApp": 10722.15,
       "MaKhoRawList": [
         "05"
       ],
@@ -300,32 +300,6 @@
       ],
       "TenThanGocList": [
         "Cục 4a.2 (Ak 7,01 - 12,00%)"
-      ],
-      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-    },
-    {
-      "kho": "Kho 5-T4",
-      "coal": "Cám 6a.1",
-      "khoCode": "Kho 5-T4",
-      "rawKhoCode": "75",
-      "sourceKhoCode": "75",
-      "coalCode": "11a.1",
-      "MaThan": "11a.1",
-      "ma_than": "11a.1",
-      "sourceFix": "",
-      "TonDK": 20208.23,
-      "NhapTK": 0.0,
-      "XuatTK": 0.0,
-      "ton": 20208.23,
-      "ttcoApp": 20208.23,
-      "MaKhoRawList": [
-        "75"
-      ],
-      "MaThanList": [
-        "11a.1"
-      ],
-      "TenThanGocList": [
-        "Cám 6a.1 (Ak 35,01 - 40%)"
       ],
       "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
     },
@@ -365,11 +339,11 @@
       "MaThan": "4a.2",
       "ma_than": "4a.2",
       "sourceFix": "",
-      "TonDK": 1821.3,
+      "TonDK": 7505.3,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 1821.3,
-      "ttcoApp": 1821.3,
+      "ton": 7505.3,
+      "ttcoApp": 7505.3,
       "MaKhoRawList": [
         "06"
       ],
@@ -391,11 +365,11 @@
       "MaThan": "6A.1",
       "ma_than": "6A.1",
       "sourceFix": "",
-      "TonDK": 2291.12,
+      "TonDK": 497.52,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 2291.12,
-      "ttcoApp": 2291.12,
+      "ton": 497.52,
+      "ttcoApp": 497.52,
       "MaKhoRawList": [
         "07"
       ],
@@ -443,11 +417,11 @@
       "MaThan": "11a.1",
       "ma_than": "11a.1",
       "sourceFix": "",
-      "TonDK": 7850.39,
-      "NhapTK": 4181.0,
+      "TonDK": 4539.39,
+      "NhapTK": 4721.0,
       "XuatTK": 7903.0,
-      "ton": 4128.39,
-      "ttcoApp": 4128.39,
+      "ton": 1357.39,
+      "ttcoApp": 1357.39,
       "MaKhoRawList": [
         "09"
       ],
@@ -469,18 +443,20 @@
       "MaThan": "11a.256",
       "ma_than": "11a.256",
       "sourceFix": "",
-      "TonDK": 20960.58,
+      "TonDK": 24176.58,
       "NhapTK": 2940.0,
       "XuatTK": 0.0,
-      "ton": 23900.58,
-      "ttcoApp": 23900.58,
+      "ton": 27116.58,
+      "ttcoApp": 27116.58,
       "MaKhoRawList": [
         "09"
       ],
       "MaThanList": [
         "11a.256",
         "11a.265",
+        "11a.266",
         "11a.267",
+        "11a.270",
         "11a.286",
         "11a.288",
         "11a.289",
@@ -492,17 +468,24 @@
         "11a.296",
         "11a.297",
         "11a.298",
+        "11a.299",
         "11a.300",
         "11a.301",
         "11a.302",
         "11a.303",
         "11a.304",
+        "11a.305",
+        "11a.306",
+        "11a.307",
+        "11a.308",
         "11a.309"
       ],
       "TenThanGocList": [
         "Cám 6a.14 (Úc - Tàu MV Lime Mia)",
         "Cám 6a.14 (Úc - Tàu MV Shine Ruby)",
+        "Cám 6a.14 (Úc - Tàu MV Michalis)",
         "Cám 6a.14 (Mozambique - Tàu MV Madredeus)",
+        "Cám 6a.14 (Úc - Tàu Fortune Atlas)",
         "Cám 6a.14 (Mozambique - Tầu MV Madredeus + Lào - Tầu Việt Thuận 235-06)",
         "Cám 6a.14 (Úc-Tầu MV Woolloomooloo+Lào-Tầu Việt Thuận 235-06 Lần 2)",
         "Cám 6a.14 (Úc-Tầu MV Sidari+Nam Phi-Tầu MV Common Spirit+Lào-Tầu Việt Thuận 26-03 Lần 2)",
@@ -514,11 +497,16 @@
         "Cám 6a.14 (Úc - Tầu Fortune Atlas + Lào - Tầu Việt Thuận 235-06 Lần 3)",
         "Cám 6a.14 (Úc - Tầu Fortune Atlas + Lào - Tầu Việt Thuận 26-01)",
         "Cám 6a.14 (Mozambique - Tầu MV Unity Sakura + Lào - Tầu Trường Nguyên Star lần 2)",
+        "Cám 6a.14 (Mozambique - Tầu MV Unity Sakura + Lào - Tầu Việt Thuận 26-03 lần 3)",
         "Cám 6a.14 (Mozambique - Tàu MV Unity Sakura)",
         "Cám 6a.14 (Úc - Tàu MV Chariklia Junior)",
         "Cám 6a.14 (Mozambique - Tàu MV Andros Spirit)",
         "Cám 6a.14 (Mozambique - Tàu MV Meteor + Lào - Tầu VTA Neptune lần 2)",
         "Cám 6a.14 (Úc - Tàu Fortune Atlas + Lào - Tầu Việt Thuận 215-06 Lần 2)",
+        "Cám 6a.14 (Nga - Tầu MV Broad Rich + Lào - Tầu Việt Thuận 235 Lần 2)",
+        "Cám 6a.14 (Nga - Tầu MV Broad Rich + Lào - Tầu Việt Thuận 215-06 Lần 2)",
+        "Cám 6a.14 (Nga - Tầu MV Broad Rich + Lào - Tầu VTA Oceanus Lần 2)",
+        "Cám 6a.14 (Mozambique-Tầu MV Lyric Harmony+Lào-Tầu VTA Oceanus Lần 2)",
         "Cám 6a.14 (Úc-Tàu MV Marianne Stoeger Lần 3+Mozambique-Tầu MV Queen Sarah)"
       ],
       "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
@@ -533,11 +521,11 @@
       "MaThan": "10A.1",
       "ma_than": "10A.1",
       "sourceFix": "",
-      "TonDK": 5597.1,
+      "TonDK": 9963.1,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 5597.1,
-      "ttcoApp": 5597.1,
+      "ton": 9963.1,
+      "ttcoApp": 9963.1,
       "MaKhoRawList": [
         "10"
       ],
@@ -559,11 +547,11 @@
       "MaThan": "10a.266",
       "ma_than": "10a.266",
       "sourceFix": "",
-      "TonDK": 13575.71,
+      "TonDK": 24154.71,
       "NhapTK": 4377.0,
       "XuatTK": 1847.0,
-      "ton": 16105.71,
-      "ttcoApp": 16105.71,
+      "ton": 26684.71,
+      "ttcoApp": 26684.71,
       "MaKhoRawList": [
         "10"
       ],
@@ -659,11 +647,11 @@
       "MaThan": "9A.1",
       "ma_than": "9A.1",
       "sourceFix": "",
-      "TonDK": 29424.83,
+      "TonDK": 16500.83,
       "NhapTK": 1487.0,
       "XuatTK": 3101.0,
-      "ton": 27810.83,
-      "ttcoApp": 27810.83,
+      "ton": 14886.83,
+      "ttcoApp": 14886.83,
       "MaKhoRawList": [
         "11"
       ],
@@ -685,11 +673,11 @@
       "MaThan": "9B.1",
       "ma_than": "9B.1",
       "sourceFix": "",
-      "TonDK": 397.8,
+      "TonDK": -6.2,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 397.8,
-      "ttcoApp": 397.8,
+      "ton": -6.2,
+      "ttcoApp": -6.2,
       "MaKhoRawList": [
         "11"
       ],
@@ -711,11 +699,11 @@
       "MaThan": "8B.1",
       "ma_than": "8B.1",
       "sourceFix": "",
-      "TonDK": 13480.54,
+      "TonDK": 21489.54,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 13480.54,
-      "ttcoApp": 13480.54,
+      "ton": 21489.54,
+      "ttcoApp": 21489.54,
       "MaKhoRawList": [
         "12"
       ],
@@ -733,9 +721,9 @@
       "khoCode": "Kho 13",
       "rawKhoCode": "13",
       "sourceKhoCode": "13",
-      "coalCode": "8a.1",
-      "MaThan": "8a.1",
-      "ma_than": "8a.1",
+      "coalCode": "8A.1",
+      "MaThan": "8A.1",
+      "ma_than": "8A.1",
       "sourceFix": "",
       "TonDK": 16204.59,
       "NhapTK": 0.0,
@@ -746,7 +734,7 @@
         "13"
       ],
       "MaThanList": [
-        "8a.1"
+        "8A.1"
       ],
       "TenThanGocList": [
         "Cám 3a.1 (Ak 10,01 - 13,00%)"
@@ -789,11 +777,11 @@
       "MaThan": "5a.1",
       "ma_than": "5a.1",
       "sourceFix": "",
-      "TonDK": 7580.99,
-      "NhapTK": 1680.0,
+      "TonDK": 9079.02,
+      "NhapTK": 1986.0,
       "XuatTK": 0.0,
-      "ton": 9260.99,
-      "ttcoApp": 9260.99,
+      "ton": 11065.02,
+      "ttcoApp": 11065.02,
       "MaKhoRawList": [
         "15"
       ],
@@ -815,11 +803,11 @@
       "MaThan": "5A.1",
       "ma_than": "5A.1",
       "sourceFix": "",
-      "TonDK": 16587.33,
-      "NhapTK": 0.0,
+      "TonDK": 17622.33,
+      "NhapTK": 532.0,
       "XuatTK": 0.0,
-      "ton": 16587.33,
-      "ttcoApp": 16587.33,
+      "ton": 18154.33,
+      "ttcoApp": 18154.33,
       "MaKhoRawList": [
         "16"
       ],
@@ -841,11 +829,11 @@
       "MaThan": "6A.1",
       "ma_than": "6A.1",
       "sourceFix": "",
-      "TonDK": 15636.18,
+      "TonDK": 8681.18,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 15636.18,
-      "ttcoApp": 15636.18,
+      "ton": 8681.18,
+      "ttcoApp": 8681.18,
       "MaKhoRawList": [
         "17"
       ],
@@ -867,11 +855,11 @@
       "MaThan": "7A.1",
       "ma_than": "7A.1",
       "sourceFix": "",
-      "TonDK": 66.19,
+      "TonDK": 334.19,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 66.19,
-      "ttcoApp": 66.19,
+      "ton": 334.19,
+      "ttcoApp": 334.19,
       "MaKhoRawList": [
         "17"
       ],
@@ -893,11 +881,11 @@
       "MaThan": "7A.1",
       "ma_than": "7A.1",
       "sourceFix": "",
-      "TonDK": 9692.0,
+      "TonDK": 7541.0,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 9692.0,
-      "ttcoApp": 9692.0,
+      "ton": 7541.0,
+      "ttcoApp": 7541.0,
       "MaKhoRawList": [
         "18"
       ],
@@ -919,11 +907,11 @@
       "MaThan": "8B.1",
       "ma_than": "8B.1",
       "sourceFix": "",
-      "TonDK": 386.26,
+      "TonDK": 19.35,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 386.26,
-      "ttcoApp": 386.26,
+      "ton": 19.35,
+      "ttcoApp": 19.35,
       "MaKhoRawList": [
         "18"
       ],
@@ -945,11 +933,11 @@
       "MaThan": "8B.1",
       "ma_than": "8B.1",
       "sourceFix": "",
-      "TonDK": 18195.96,
-      "NhapTK": 2416.0,
+      "TonDK": 14051.11,
+      "NhapTK": 3563.0,
       "XuatTK": 0.0,
-      "ton": 20611.96,
-      "ttcoApp": 20611.96,
+      "ton": 17614.11,
+      "ttcoApp": 17614.11,
       "MaKhoRawList": [
         "19"
       ],
@@ -971,11 +959,11 @@
       "MaThan": "9A.1",
       "ma_than": "9A.1",
       "sourceFix": "",
-      "TonDK": 30488.5,
-      "NhapTK": 1072.0,
+      "TonDK": 14996.5,
+      "NhapTK": 2990.0,
       "XuatTK": 6172.0,
-      "ton": 25388.5,
-      "ttcoApp": 25388.5,
+      "ton": 11814.5,
+      "ttcoApp": 11814.5,
       "MaKhoRawList": [
         "20"
       ],
@@ -997,11 +985,11 @@
       "MaThan": "9B.1",
       "ma_than": "9B.1",
       "sourceFix": "",
-      "TonDK": 1070.23,
+      "TonDK": -1439.77,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 1070.23,
-      "ttcoApp": 1070.23,
+      "ton": -1439.77,
+      "ttcoApp": -1439.77,
       "MaKhoRawList": [
         "20"
       ],
@@ -1019,20 +1007,20 @@
       "khoCode": "Kho 21",
       "rawKhoCode": "21",
       "sourceKhoCode": "21",
-      "coalCode": "10a.1",
-      "MaThan": "10a.1",
-      "ma_than": "10a.1",
+      "coalCode": "10A.1",
+      "MaThan": "10A.1",
+      "ma_than": "10A.1",
       "sourceFix": "",
-      "TonDK": 3524.95,
-      "NhapTK": 2656.0,
+      "TonDK": 2523.95,
+      "NhapTK": 5450.0,
       "XuatTK": 2043.0,
-      "ton": 4137.95,
-      "ttcoApp": 4137.95,
+      "ton": 5930.95,
+      "ttcoApp": 5930.95,
       "MaKhoRawList": [
         "21"
       ],
       "MaThanList": [
-        "10a.1"
+        "10A.1"
       ],
       "TenThanGocList": [
         "Cám 5a.1 (Ak27,01 - 31%)"
@@ -1075,11 +1063,11 @@
       "MaThan": "11a.1",
       "ma_than": "11a.1",
       "sourceFix": "",
-      "TonDK": 7579.75,
-      "NhapTK": 3260.0,
+      "TonDK": 5064.75,
+      "NhapTK": 6222.0,
       "XuatTK": 7943.0,
-      "ton": 2896.75,
-      "ttcoApp": 2896.75,
+      "ton": 3343.75,
+      "ttcoApp": 3343.75,
       "MaKhoRawList": [
         "21"
       ],
@@ -1101,11 +1089,11 @@
       "MaThan": "6A.1",
       "ma_than": "6A.1",
       "sourceFix": "",
-      "TonDK": 2649.06,
+      "TonDK": 11915.06,
       "NhapTK": 3803.0,
       "XuatTK": 530.1,
-      "ton": 5921.96,
-      "ttcoApp": 5921.96,
+      "ton": 15187.96,
+      "ttcoApp": 15187.96,
       "MaKhoRawList": [
         "23"
       ],
@@ -1127,11 +1115,11 @@
       "MaThan": "8b.1",
       "ma_than": "8b.1",
       "sourceFix": "",
-      "TonDK": 210.14,
+      "TonDK": 86.9,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 210.14,
-      "ttcoApp": 210.14,
+      "ton": 86.9,
+      "ttcoApp": 86.9,
       "MaKhoRawList": [
         "23"
       ],
@@ -1153,11 +1141,11 @@
       "MaThan": "11A.1",
       "ma_than": "11A.1",
       "sourceFix": "",
-      "TonDK": 4281.37,
+      "TonDK": 7.17,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 4281.37,
-      "ttcoApp": 4281.37,
+      "ton": 7.17,
+      "ttcoApp": 7.17,
       "MaKhoRawList": [
         "24"
       ],
@@ -1179,11 +1167,11 @@
       "MaThan": "6A.1",
       "ma_than": "6A.1",
       "sourceFix": "",
-      "TonDK": 16332.58,
+      "TonDK": 10875.58,
       "NhapTK": 0.0,
       "XuatTK": 265.86,
-      "ton": 16066.72,
-      "ttcoApp": 16066.72,
+      "ton": 10609.72,
+      "ttcoApp": 10609.72,
       "MaKhoRawList": [
         "25"
       ],
@@ -1205,11 +1193,11 @@
       "MaThan": "b32d",
       "ma_than": "b32d",
       "sourceFix": "",
-      "TonDK": 5232.16,
+      "TonDK": 6492.16,
       "NhapTK": 1572.0,
       "XuatTK": 1958.0,
-      "ton": 4846.16,
-      "ttcoApp": 4846.16,
+      "ton": 6106.16,
+      "ttcoApp": 6106.16,
       "MaKhoRawList": [
         "29"
       ],
@@ -1257,11 +1245,11 @@
       "MaThan": "b2902",
       "ma_than": "b2902",
       "sourceFix": "",
-      "TonDK": 8760.78,
+      "TonDK": 1339.78,
       "NhapTK": 0.0,
       "XuatTK": 1190.0,
-      "ton": 7570.78,
-      "ttcoApp": 7570.78,
+      "ton": 149.78,
+      "ttcoApp": 149.78,
       "MaKhoRawList": [
         "30b"
       ],
@@ -1283,11 +1271,11 @@
       "MaThan": "11b.1",
       "ma_than": "11b.1",
       "sourceFix": "",
-      "TonDK": 651.4,
+      "TonDK": 711.4,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 651.4,
-      "ttcoApp": 651.4,
+      "ton": 711.4,
+      "ttcoApp": 711.4,
       "MaKhoRawList": [
         "30b"
       ],
@@ -1309,11 +1297,11 @@
       "MaThan": "11b.1",
       "ma_than": "11b.1",
       "sourceFix": "",
-      "TonDK": 10739.9,
+      "TonDK": 11703.9,
       "NhapTK": 212.0,
       "XuatTK": 763.0,
-      "ton": 10188.9,
-      "ttcoApp": 10188.9,
+      "ton": 11152.9,
+      "ttcoApp": 11152.9,
       "MaKhoRawList": [
         "31c"
       ],
@@ -1335,11 +1323,11 @@
       "MaThan": "11b.1",
       "ma_than": "11b.1",
       "sourceFix": "",
-      "TonDK": 7983.77,
+      "TonDK": 8562.77,
       "NhapTK": 1332.0,
       "XuatTK": 840.0,
-      "ton": 8475.77,
-      "ttcoApp": 8475.77,
+      "ton": 9054.77,
+      "ttcoApp": 9054.77,
       "MaKhoRawList": [
         "31d"
       ],
@@ -1413,11 +1401,11 @@
       "MaThan": "00",
       "ma_than": "00",
       "sourceFix": "",
-      "TonDK": 0.88,
+      "TonDK": 6320.1,
       "NhapTK": 500.0,
       "XuatTK": 2000.0,
-      "ton": -1499.12,
-      "ttcoApp": -1499.12,
+      "ton": 4820.1,
+      "ttcoApp": 4820.1,
       "MaKhoRawList": [
         "43"
       ],
@@ -1439,11 +1427,11 @@
       "MaThan": "b32d",
       "ma_than": "b32d",
       "sourceFix": "",
-      "TonDK": -105.0,
+      "TonDK": 0.0,
       "NhapTK": 2194.0,
       "XuatTK": 2194.0,
-      "ton": -105.0,
-      "ttcoApp": -105.0,
+      "ton": 0.0,
+      "ttcoApp": 0.0,
       "MaKhoRawList": [
         "31b"
       ],
@@ -1465,11 +1453,11 @@
       "MaThan": "b2902",
       "ma_than": "b2902",
       "sourceFix": "",
-      "TonDK": 8980.81,
+      "TonDK": 6122.72,
       "NhapTK": 2925.0,
       "XuatTK": 3403.0,
-      "ton": 8502.81,
-      "ttcoApp": 8502.81,
+      "ton": 5644.72,
+      "ttcoApp": 5644.72,
       "MaKhoRawList": [
         "44"
       ],
@@ -1487,20 +1475,20 @@
       "khoCode": "Kho 32",
       "rawKhoCode": "44",
       "sourceKhoCode": "44",
-      "coalCode": "b29a",
-      "MaThan": "b29a",
-      "ma_than": "b29a",
+      "coalCode": "B29a",
+      "MaThan": "B29a",
+      "ma_than": "B29a",
       "sourceFix": "",
-      "TonDK": 1303.18,
+      "TonDK": 1928.51,
       "NhapTK": 1972.0,
       "XuatTK": 1246.0,
-      "ton": 2029.18,
-      "ttcoApp": 2029.18,
+      "ton": 2654.51,
+      "ttcoApp": 2654.51,
       "MaKhoRawList": [
         "44"
       ],
       "MaThanList": [
-        "b29a"
+        "B29a"
       ],
       "TenThanGocList": [
         "Cám đá"
@@ -1517,11 +1505,11 @@
       "MaThan": "00",
       "ma_than": "00",
       "sourceFix": "",
-      "TonDK": 2439.68,
+      "TonDK": 15591.31,
       "NhapTK": 1147.0,
       "XuatTK": 1940.08,
-      "ton": 1646.6,
-      "ttcoApp": 1646.6,
+      "ton": 14798.23,
+      "ttcoApp": 14798.23,
       "MaKhoRawList": [
         "44"
       ],
@@ -1543,11 +1531,11 @@
       "MaThan": "B29a",
       "ma_than": "B29a",
       "sourceFix": "",
-      "TonDK": 10612.44,
-      "NhapTK": 3722.0,
+      "TonDK": 2680.74,
+      "NhapTK": 5494.0,
       "XuatTK": 5414.6,
-      "ton": 8919.84,
-      "ttcoApp": 8919.84,
+      "ton": 2760.14,
+      "ttcoApp": 2760.14,
       "MaKhoRawList": [
         "45"
       ],
@@ -1569,11 +1557,11 @@
       "MaThan": "6a.1",
       "ma_than": "6a.1",
       "sourceFix": "",
-      "TonDK": 31905.46,
+      "TonDK": 9015.46,
       "NhapTK": 0.0,
       "XuatTK": 3803.0,
-      "ton": 28102.46,
-      "ttcoApp": 28102.46,
+      "ton": 5212.46,
+      "ttcoApp": 5212.46,
       "MaKhoRawList": [
         "34a"
       ],
@@ -1582,58 +1570,6 @@
       ],
       "TenThanGocList": [
         "Cám 1 (Ak 5,00 - 8,00%)"
-      ],
-      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-    },
-    {
-      "kho": "Kho 35",
-      "coal": "Than NK (Úc -Tàu FORTUNE ATLAS)",
-      "khoCode": "Kho 35",
-      "rawKhoCode": "34",
-      "sourceKhoCode": "34",
-      "coalCode": "NHK.309",
-      "MaThan": "NHK.309",
-      "ma_than": "NHK.309",
-      "sourceFix": "",
-      "TonDK": 1356.0,
-      "NhapTK": 0.0,
-      "XuatTK": 0.0,
-      "ton": 1356.0,
-      "ttcoApp": 1356.0,
-      "MaKhoRawList": [
-        "34"
-      ],
-      "MaThanList": [
-        "NHK.309"
-      ],
-      "TenThanGocList": [
-        "Than NK (Úc -Tàu FORTUNE ATLAS)"
-      ],
-      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-    },
-    {
-      "kho": "Kho 35",
-      "coal": "Than NK (Úc -Tàu MV MICHALIS)",
-      "khoCode": "Kho 35",
-      "rawKhoCode": "34",
-      "sourceKhoCode": "34",
-      "coalCode": "NHK.314",
-      "MaThan": "NHK.314",
-      "ma_than": "NHK.314",
-      "sourceFix": "",
-      "TonDK": 2804.0,
-      "NhapTK": 0.0,
-      "XuatTK": 0.0,
-      "ton": 2804.0,
-      "ttcoApp": 2804.0,
-      "MaKhoRawList": [
-        "34"
-      ],
-      "MaThanList": [
-        "NHK.314"
-      ],
-      "TenThanGocList": [
-        "Than NK (Úc -Tàu MV MICHALIS)"
       ],
       "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
     },
@@ -1647,11 +1583,11 @@
       "MaThan": "B32d",
       "ma_than": "B32d",
       "sourceFix": "",
-      "TonDK": 22023.59,
+      "TonDK": 7444.59,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 22023.59,
-      "ttcoApp": 22023.59,
+      "ton": 7444.59,
+      "ttcoApp": 7444.59,
       "MaKhoRawList": [
         "36"
       ],
@@ -1673,11 +1609,11 @@
       "MaThan": "00",
       "ma_than": "00",
       "sourceFix": "",
-      "TonDK": 21464.81,
+      "TonDK": 526.81,
       "NhapTK": 0.0,
       "XuatTK": 0.0,
-      "ton": 21464.81,
-      "ttcoApp": 21464.81,
+      "ton": 526.81,
+      "ttcoApp": 526.81,
       "MaKhoRawList": [
         "46a"
       ],
@@ -1691,110 +1627,6 @@
     },
     {
       "kho": "Kho 39",
-      "coal": "Than Anthracite Lào Tầu VIỆT THUẬN 215-06 LẦN 2",
-      "khoCode": "Kho 39",
-      "rawKhoCode": "28",
-      "sourceKhoCode": "28",
-      "coalCode": "NHK.338",
-      "MaThan": "NHK.338",
-      "ma_than": "NHK.338",
-      "sourceFix": "KHO39_NHK_DETAIL",
-      "TonDK": 2473.22,
-      "NhapTK": 0.0,
-      "XuatTK": 0.0,
-      "ton": 2473.22,
-      "ttcoApp": 2473.22,
-      "MaKhoRawList": [
-        "28"
-      ],
-      "MaThanList": [
-        "NHK.338"
-      ],
-      "TenThanGocList": [
-        "Than Anthracite Lào Tầu VIỆT THUẬN 215-06 LẦN 2"
-      ],
-      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-    },
-    {
-      "kho": "Kho 39",
-      "coal": "Than Anthracite Lào Tầu VIỆT THUẬN 235 Lần 2",
-      "khoCode": "Kho 39",
-      "rawKhoCode": "28",
-      "sourceKhoCode": "28",
-      "coalCode": "NHK.340",
-      "MaThan": "NHK.340",
-      "ma_than": "NHK.340",
-      "sourceFix": "KHO39_NHK_DETAIL",
-      "TonDK": 1641.6,
-      "NhapTK": 0.0,
-      "XuatTK": 0.0,
-      "ton": 1641.6,
-      "ttcoApp": 1641.6,
-      "MaKhoRawList": [
-        "28"
-      ],
-      "MaThanList": [
-        "NHK.340"
-      ],
-      "TenThanGocList": [
-        "Than Anthracite Lào Tầu VIỆT THUẬN 235 Lần 2"
-      ],
-      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-    },
-    {
-      "kho": "Kho 39",
-      "coal": "Than Anthracite Lào Tầu VIỆT THUẬN 235-01",
-      "khoCode": "Kho 39",
-      "rawKhoCode": "28",
-      "sourceKhoCode": "28",
-      "coalCode": "NHK.342",
-      "MaThan": "NHK.342",
-      "ma_than": "NHK.342",
-      "sourceFix": "KHO39_NHK_DETAIL",
-      "TonDK": 2652.71,
-      "NhapTK": 0.0,
-      "XuatTK": 0.0,
-      "ton": 2652.71,
-      "ttcoApp": 2652.71,
-      "MaKhoRawList": [
-        "28"
-      ],
-      "MaThanList": [
-        "NHK.342"
-      ],
-      "TenThanGocList": [
-        "Than Anthracite Lào Tầu VIỆT THUẬN 235-01"
-      ],
-      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-    },
-    {
-      "kho": "Kho 39",
-      "coal": "Than NK (Mozambique - Tầu MV LYRIC HARMONY)",
-      "khoCode": "Kho 39",
-      "rawKhoCode": "28",
-      "sourceKhoCode": "28",
-      "coalCode": "NHK.341",
-      "MaThan": "NHK.341",
-      "ma_than": "NHK.341",
-      "sourceFix": "KHO39_NHK_DETAIL",
-      "TonDK": 10779.66,
-      "NhapTK": 0.0,
-      "XuatTK": 0.0,
-      "ton": 10779.66,
-      "ttcoApp": 10779.66,
-      "MaKhoRawList": [
-        "28"
-      ],
-      "MaThanList": [
-        "NHK.341"
-      ],
-      "TenThanGocList": [
-        "Than NK (Mozambique - Tầu MV LYRIC HARMONY)"
-      ],
-      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-    },
-    {
-      "kho": "Kho 39",
       "coal": "Than NK (Mozambique - Tầu MV QUEEN SARAH)",
       "khoCode": "Kho 39",
       "rawKhoCode": "28",
@@ -1803,11 +1635,11 @@
       "MaThan": "NHK.346",
       "ma_than": "NHK.346",
       "sourceFix": "KHO39_NHK_DETAIL",
-      "TonDK": 0.0,
+      "TonDK": 2839.22,
       "NhapTK": 0.0,
       "XuatTK": 2190.56,
-      "ton": -2190.56,
-      "ttcoApp": -2190.56,
+      "ton": 648.66,
+      "ttcoApp": 648.66,
       "MaKhoRawList": [
         "28"
       ],
@@ -1829,11 +1661,11 @@
       "MaThan": "NHK.348",
       "ma_than": "NHK.348",
       "sourceFix": "KHO39_NHK_DETAIL",
-      "TonDK": 0.0,
+      "TonDK": 2300.0,
       "NhapTK": 7871.94,
       "XuatTK": 0.0,
-      "ton": 7871.94,
-      "ttcoApp": 7871.94,
+      "ton": 10171.94,
+      "ttcoApp": 10171.94,
       "MaKhoRawList": [
         "28"
       ],
@@ -1847,6 +1679,32 @@
     },
     {
       "kho": "Kho 39",
+      "coal": "Than NK (Úc - Tầu MV GENEVA QUEEN)",
+      "khoCode": "Kho 39",
+      "rawKhoCode": "28",
+      "sourceKhoCode": "28",
+      "coalCode": "NHK.347",
+      "MaThan": "NHK.347",
+      "ma_than": "NHK.347",
+      "sourceFix": "KHO39_NHK_DETAIL",
+      "TonDK": 4977.31,
+      "NhapTK": 0.0,
+      "XuatTK": 0.0,
+      "ton": 4977.31,
+      "ttcoApp": 4977.31,
+      "MaKhoRawList": [
+        "28"
+      ],
+      "MaThanList": [
+        "NHK.347"
+      ],
+      "TenThanGocList": [
+        "Than NK (Úc - Tầu MV GENEVA QUEEN)"
+      ],
+      "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
+    },
+    {
+      "kho": "Kho 39",
       "coal": "Than NK (Úc -Tàu MV MARIANNE STOEGER (LẦN 3)",
       "khoCode": "Kho 39",
       "rawKhoCode": "28",
@@ -1855,11 +1713,11 @@
       "MaThan": "NHK.344",
       "ma_than": "NHK.344",
       "sourceFix": "KHO39_NHK_DETAIL",
-      "TonDK": 0.0,
+      "TonDK": 6857.14,
       "NhapTK": 0.0,
       "XuatTK": 2545.3,
-      "ton": -2545.3,
-      "ttcoApp": -2545.3,
+      "ton": 4311.84,
+      "ttcoApp": 4311.84,
       "MaKhoRawList": [
         "28"
       ],
@@ -1881,11 +1739,11 @@
       "MaThan": "B5.01",
       "ma_than": "B5.01",
       "sourceFix": "",
-      "TonDK": 6202.14,
-      "NhapTK": 4997.0,
+      "TonDK": 6001.75,
+      "NhapTK": 7679.0,
       "XuatTK": 7490.68,
-      "ton": 3708.46,
-      "ttcoApp": 3708.46,
+      "ton": 6190.07,
+      "ttcoApp": 6190.07,
       "MaKhoRawList": [
         "60"
       ],
