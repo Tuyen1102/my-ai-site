@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-06 08:00:09",
+    "updatedAt": "2026-12-06 11:00:09",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -147,9 +147,9 @@
       "KhoApp": "UNMAPPED_K05",
       "CoalApp": "Bã sàng nguyên khai",
       "TonDK": 368.1,
-      "NhapTK": 660.55,
+      "NhapTK": 843.55,
       "XuatTK": 0.0,
-      "TonCK": 1028.65,
+      "TonCK": 1211.65,
       "TonCK_CDOTHAN": 368.1,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -175,9 +175,9 @@
       "KhoApp": "UNMAPPED_K06",
       "CoalApp": "Cám 6A.1 (sấy)",
       "TonDK": 0.0,
-      "NhapTK": 7958.0,
+      "NhapTK": 9787.0,
       "XuatTK": 0.0,
-      "TonCK": 7958.0,
+      "TonCK": 9787.0,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -189,9 +189,9 @@
       "KhoApp": "UNMAPPED_K06",
       "CoalApp": "Cám đá",
       "TonDK": 0.0,
-      "NhapTK": 3210.0,
+      "NhapTK": 3785.0,
       "XuatTK": 0.0,
-      "TonCK": 3210.0,
+      "TonCK": 3785.0,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -217,9 +217,9 @@
       "KhoApp": "UNMAPPED_k06",
       "CoalApp": "Than nguyên khai",
       "TonDK": 0.0,
-      "NhapTK": 6144.39,
-      "XuatTK": 1307.0,
-      "TonCK": 4837.39,
+      "NhapTK": 9482.33,
+      "XuatTK": 1367.0,
+      "TonCK": 8115.33,
       "TonCK_CDOTHAN": 160.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -245,8 +245,8 @@
       "KhoApp": "UNMAPPED_k59",
       "CoalApp": "Cám 6b.1",
       "TonDK": -102.0,
-      "NhapTK": 35557.0,
-      "XuatTK": 35511.0,
+      "NhapTK": 45225.0,
+      "XuatTK": 45179.0,
       "TonCK": -56.0,
       "TonCK_CDOTHAN": -98.0,
       "Flags": [
