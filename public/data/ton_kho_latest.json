@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-06 08:00:09",
+    "updatedAt": "2026-12-06 11:00:09",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -1299,9 +1299,9 @@
       "sourceFix": "",
       "TonDK": 8562.77,
       "NhapTK": 3977.0,
-      "XuatTK": 840.0,
-      "ton": 11699.77,
-      "ttcoApp": 11699.77,
+      "XuatTK": 1395.0,
+      "ton": 11144.77,
+      "ttcoApp": 11144.77,
       "MaKhoRawList": [
         "31d"
       ],
@@ -1428,10 +1428,10 @@
       "ma_than": "b2902",
       "sourceFix": "",
       "TonDK": 6122.72,
-      "NhapTK": 8026.0,
-      "XuatTK": 7958.0,
-      "ton": 6190.72,
-      "ttcoApp": 6190.72,
+      "NhapTK": 8862.0,
+      "XuatTK": 9787.0,
+      "ton": 5197.72,
+      "ttcoApp": 5197.72,
       "MaKhoRawList": [
         "44"
       ],
@@ -1455,9 +1455,9 @@
       "sourceFix": "",
       "TonDK": 1928.51,
       "NhapTK": 2227.0,
-      "XuatTK": 3210.0,
-      "ton": 945.51,
-      "ttcoApp": 945.51,
+      "XuatTK": 3785.0,
+      "ton": 370.51,
+      "ttcoApp": 370.51,
       "MaKhoRawList": [
         "44"
       ],
@@ -1480,10 +1480,10 @@
       "ma_than": "00",
       "sourceFix": "",
       "TonDK": 15591.31,
-      "NhapTK": 1307.0,
-      "XuatTK": 6144.39,
-      "ton": 10753.92,
-      "ttcoApp": 10753.92,
+      "NhapTK": 1367.0,
+      "XuatTK": 9482.33,
+      "ton": 7475.98,
+      "ttcoApp": 7475.98,
       "MaKhoRawList": [
         "44"
       ],
