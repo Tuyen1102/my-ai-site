@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-07 08:00:10",
+    "updatedAt": "2026-12-07 11:00:10",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -12,9 +12,9 @@
     "NamHT": 2026,
     "ThangTu": 12,
     "ThangDen": 12,
-    "rowCount": 62,
-    "rawRowCount": 127,
-    "auditRowCount": 127,
+    "rowCount": 63,
+    "rawRowCount": 128,
+    "auditRowCount": 128,
     "warningCount": 15,
     "removedRowCount": 15,
     "formula": "TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat",
@@ -65,8 +65,8 @@
     "noUnmappedInMain": true,
     "noZeroAllInMain": true,
     "noKho32Cam8C": true,
-    "kho39RowCount": 5,
-    "kho39NhkRowCount": 5,
+    "kho39RowCount": 6,
+    "kho39NhkRowCount": 6,
     "kho39Rows": [
       {
         "kho": "Kho 39",
@@ -122,6 +122,32 @@
       },
       {
         "kho": "Kho 39",
+        "coal": "Than NK (Úc - Tầu MV AESCHYLUS GRAECIA)",
+        "khoCode": "Kho 39",
+        "rawKhoCode": "28",
+        "sourceKhoCode": "28",
+        "coalCode": "NHK.350",
+        "MaThan": "NHK.350",
+        "ma_than": "NHK.350",
+        "sourceFix": "KHO39_NHK_DETAIL",
+        "TonDK": 0.0,
+        "NhapTK": 2700.0,
+        "XuatTK": 0.0,
+        "ton": 2700.0,
+        "ttcoApp": 2700.0,
+        "MaKhoRawList": [
+          "28"
+        ],
+        "MaThanList": [
+          "NHK.350"
+        ],
+        "TenThanGocList": [
+          "Than NK (Úc - Tầu MV AESCHYLUS GRAECIA)"
+        ],
+        "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
+      },
+      {
+        "kho": "Kho 39",
         "coal": "Than NK (Úc - Tầu MV GENEVA QUEEN)",
         "khoCode": "Kho 39",
         "rawKhoCode": "28",
@@ -148,6 +174,32 @@
       },
       {
         "kho": "Kho 39",
+        "coal": "Than NK (Úc - Tầu MV MARGRETH PISSAREK)",
+        "khoCode": "Kho 39",
+        "rawKhoCode": "28",
+        "sourceKhoCode": "28",
+        "coalCode": "NHK.349",
+        "MaThan": "NHK.349",
+        "ma_than": "NHK.349",
+        "sourceFix": "KHO39_NHK_DETAIL",
+        "TonDK": 0.0,
+        "NhapTK": 3888.0,
+        "XuatTK": 0.0,
+        "ton": 3888.0,
+        "ttcoApp": 3888.0,
+        "MaKhoRawList": [
+          "28"
+        ],
+        "MaThanList": [
+          "NHK.349"
+        ],
+        "TenThanGocList": [
+          "Than NK (Úc - Tầu MV MARGRETH PISSAREK)"
+        ],
+        "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
+      },
+      {
+        "kho": "Kho 39",
         "coal": "Than NK (Úc -Tàu MV MARIANNE STOEGER (LẦN 3)",
         "khoCode": "Kho 39",
         "rawKhoCode": "28",
@@ -169,32 +221,6 @@
         ],
         "TenThanGocList": [
           "Than NK (Úc -Tàu MV MARIANNE STOEGER (LẦN 3)"
-        ],
-        "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
-      },
-      {
-        "kho": "Kho 39",
-        "coal": "Than NK +15 (Nga - Tàu NEW HUNTER)",
-        "khoCode": "Kho 39",
-        "rawKhoCode": "28",
-        "sourceKhoCode": "28",
-        "coalCode": "NHK.04",
-        "MaThan": "NHK.04",
-        "ma_than": "NHK.04",
-        "sourceFix": "KHO39_NHK_DETAIL",
-        "TonDK": 0.0,
-        "NhapTK": 3000.0,
-        "XuatTK": 0.0,
-        "ton": 3000.0,
-        "ttcoApp": 3000.0,
-        "MaKhoRawList": [
-          "28"
-        ],
-        "MaThanList": [
-          "NHK.04"
-        ],
-        "TenThanGocList": [
-          "Than NK +15 (Nga - Tàu NEW HUNTER)"
         ],
         "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
       }
