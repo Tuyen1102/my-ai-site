@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-07 11:00:10",
+    "updatedAt": "2026-12-08 08:00:11",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -54,10 +54,10 @@
       "ma_than": "B11C",
       "sourceFix": "",
       "TonDK": 757.86,
-      "NhapTK": 2320.0,
+      "NhapTK": 2737.0,
       "XuatTK": 2862.7,
-      "ton": 215.16,
-      "ttcoApp": 215.16,
+      "ton": 632.16,
+      "ttcoApp": 632.16,
       "MaKhoRawList": [
         "01"
       ],
@@ -236,10 +236,10 @@
       "ma_than": "4a.1",
       "sourceFix": "",
       "TonDK": 237.92,
-      "NhapTK": 2071.0,
+      "NhapTK": 2357.0,
       "XuatTK": 246.5,
-      "ton": 2062.42,
-      "ttcoApp": 2062.42,
+      "ton": 2348.42,
+      "ttcoApp": 2348.42,
       "MaKhoRawList": [
         "03"
       ],
@@ -418,10 +418,10 @@
       "ma_than": "11a.1",
       "sourceFix": "",
       "TonDK": 4539.39,
-      "NhapTK": 9137.0,
+      "NhapTK": 10750.0,
       "XuatTK": 11731.0,
-      "ton": 1945.39,
-      "ttcoApp": 1945.39,
+      "ton": 3558.39,
+      "ttcoApp": 3558.39,
       "MaKhoRawList": [
         "09"
       ],
@@ -522,10 +522,10 @@
       "ma_than": "10A.1",
       "sourceFix": "",
       "TonDK": 9963.1,
-      "NhapTK": 0.0,
+      "NhapTK": 337.0,
       "XuatTK": 0.0,
-      "ton": 9963.1,
-      "ttcoApp": 9963.1,
+      "ton": 10300.1,
+      "ttcoApp": 10300.1,
       "MaKhoRawList": [
         "10"
       ],
@@ -778,10 +778,10 @@
       "ma_than": "5a.1",
       "sourceFix": "",
       "TonDK": 9079.02,
-      "NhapTK": 3234.0,
+      "NhapTK": 3332.0,
       "XuatTK": 0.0,
-      "ton": 12313.02,
-      "ttcoApp": 12313.02,
+      "ton": 12411.02,
+      "ttcoApp": 12411.02,
       "MaKhoRawList": [
         "15"
       ],
@@ -804,10 +804,10 @@
       "ma_than": "5A.1",
       "sourceFix": "",
       "TonDK": 17622.33,
-      "NhapTK": 697.0,
+      "NhapTK": 1086.0,
       "XuatTK": 253.0,
-      "ton": 18066.33,
-      "ttcoApp": 18066.33,
+      "ton": 18455.33,
+      "ttcoApp": 18455.33,
       "MaKhoRawList": [
         "16"
       ],
@@ -882,10 +882,10 @@
       "ma_than": "7A.1",
       "sourceFix": "",
       "TonDK": 7541.0,
-      "NhapTK": 1151.0,
+      "NhapTK": 1716.0,
       "XuatTK": 6948.0,
-      "ton": 1744.0,
-      "ttcoApp": 1744.0,
+      "ton": 2309.0,
+      "ttcoApp": 2309.0,
       "MaKhoRawList": [
         "18"
       ],
@@ -960,10 +960,10 @@
       "ma_than": "9A.1",
       "sourceFix": "",
       "TonDK": 14996.5,
-      "NhapTK": 4609.0,
+      "NhapTK": 5104.0,
       "XuatTK": 17822.0,
-      "ton": 1783.5,
-      "ttcoApp": 1783.5,
+      "ton": 2278.5,
+      "ttcoApp": 2278.5,
       "MaKhoRawList": [
         "20"
       ],
@@ -1012,10 +1012,10 @@
       "ma_than": "10A.1",
       "sourceFix": "",
       "TonDK": 2523.95,
-      "NhapTK": 9455.0,
+      "NhapTK": 10594.0,
       "XuatTK": 9813.0,
-      "ton": 2165.95,
-      "ttcoApp": 2165.95,
+      "ton": 3304.95,
+      "ttcoApp": 3304.95,
       "MaKhoRawList": [
         "21"
       ],
@@ -1064,10 +1064,10 @@
       "ma_than": "11a.1",
       "sourceFix": "",
       "TonDK": 5064.75,
-      "NhapTK": 14064.0,
+      "NhapTK": 14643.0,
       "XuatTK": 13368.0,
-      "ton": 5760.75,
-      "ttcoApp": 5760.75,
+      "ton": 6339.75,
+      "ttcoApp": 6339.75,
       "MaKhoRawList": [
         "21"
       ],
@@ -1506,10 +1506,10 @@
       "ma_than": "B29a",
       "sourceFix": "",
       "TonDK": 2680.74,
-      "NhapTK": 8570.0,
+      "NhapTK": 9813.0,
       "XuatTK": 10835.4,
-      "ton": 415.34,
-      "ttcoApp": 415.34,
+      "ton": 1658.34,
+      "ttcoApp": 1658.34,
       "MaKhoRawList": [
         "45"
       ],
@@ -1766,10 +1766,10 @@
       "ma_than": "B5.01",
       "sourceFix": "",
       "TonDK": 6001.75,
-      "NhapTK": 11839.0,
+      "NhapTK": 13593.0,
       "XuatTK": 15356.31,
-      "ton": 2484.44,
-      "ttcoApp": 2484.44,
+      "ton": 4238.44,
+      "ttcoApp": 4238.44,
       "MaKhoRawList": [
         "60"
       ],
