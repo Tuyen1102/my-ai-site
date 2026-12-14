@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-14 08:00:09",
+    "updatedAt": "2026-12-14 11:00:09",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -13,10 +13,10 @@
     "ThangTu": 12,
     "ThangDen": 12,
     "rowCount": 68,
-    "rawRowCount": 137,
-    "auditRowCount": 137,
-    "warningCount": 18,
-    "removedRowCount": 18,
+    "rawRowCount": 139,
+    "auditRowCount": 139,
+    "warningCount": 19,
+    "removedRowCount": 19,
     "formula": "TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat",
     "filters": [
       "Exclude UNMAPPED_OR_BLOCKED_KHO from main JSON",
@@ -65,8 +65,8 @@
     "noUnmappedInMain": true,
     "noZeroAllInMain": true,
     "noKho32Cam8C": true,
-    "kho39RowCount": 7,
-    "kho39NhkRowCount": 7,
+    "kho39RowCount": 9,
+    "kho39NhkRowCount": 9,
     "kho39Rows": [
       {
         "kho": "Kho 39",
@@ -80,9 +80,9 @@
         "sourceFix": "KHO39_NHK_DETAIL",
         "TonDK": 0.0,
         "NhapTK": 5101.09,
-        "XuatTK": 3539.98,
-        "ton": 1561.11,
-        "ttcoApp": 1561.11,
+        "XuatTK": 4986.82,
+        "ton": 114.27,
+        "ttcoApp": 114.27,
         "MaKhoRawList": [
           "28"
         ],
@@ -91,6 +91,58 @@
         ],
         "TenThanGocList": [
           "Than Anthracite Lào Tầu GOLDEN STAR LẦN 3"
+        ],
+        "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
+      },
+      {
+        "kho": "Kho 39",
+        "coal": "Than Anthracite Lào Tầu ĐÔNG BẮC 22-10",
+        "khoCode": "Kho 39",
+        "rawKhoCode": "28",
+        "sourceKhoCode": "28",
+        "coalCode": "NHK.353",
+        "MaThan": "NHK.353",
+        "ma_than": "NHK.353",
+        "sourceFix": "KHO39_NHK_DETAIL",
+        "TonDK": 0.0,
+        "NhapTK": 1800.0,
+        "XuatTK": 1003.38,
+        "ton": 796.62,
+        "ttcoApp": 796.62,
+        "MaKhoRawList": [
+          "28"
+        ],
+        "MaThanList": [
+          "NHK.353"
+        ],
+        "TenThanGocList": [
+          "Than Anthracite Lào Tầu ĐÔNG BẮC 22-10"
+        ],
+        "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
+      },
+      {
+        "kho": "Kho 39",
+        "coal": "Than NK (Mozambique - Tầu MV ORANGE HARMONY)",
+        "khoCode": "Kho 39",
+        "rawKhoCode": "28",
+        "sourceKhoCode": "28",
+        "coalCode": "NHK.352",
+        "MaThan": "NHK.352",
+        "ma_than": "NHK.352",
+        "sourceFix": "KHO39_NHK_DETAIL",
+        "TonDK": 0.0,
+        "NhapTK": 1485.0,
+        "XuatTK": 0.0,
+        "ton": 1485.0,
+        "ttcoApp": 1485.0,
+        "MaKhoRawList": [
+          "28"
+        ],
+        "MaThanList": [
+          "NHK.352"
+        ],
+        "TenThanGocList": [
+          "Than NK (Mozambique - Tầu MV ORANGE HARMONY)"
         ],
         "sourceFormula": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX: TonDK=CDOTHAN; Nhap=ThanNhap+ThanVaoSang(2011,2021); Xuat=ThanXuatCT; TonCK=TonDK+Nhap-Xuat"
       },
@@ -132,9 +184,9 @@
         "sourceFix": "KHO39_NHK_DETAIL",
         "TonDK": 2300.0,
         "NhapTK": 8271.77,
-        "XuatTK": 3337.78,
-        "ton": 7233.99,
-        "ttcoApp": 7233.99,
+        "XuatTK": 5257.47,
+        "ton": 5314.3,
+        "ttcoApp": 5314.3,
         "MaKhoRawList": [
           "28"
         ],
