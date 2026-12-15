@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-14 11:00:09",
+    "updatedAt": "2026-12-15 08:00:11",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -808,10 +808,10 @@
       "ma_than": "5A.1",
       "sourceFix": "",
       "TonDK": 17622.33,
-      "NhapTK": 2860.0,
+      "NhapTK": 3047.0,
       "XuatTK": 10609.0,
-      "ton": 9873.33,
-      "ttcoApp": 9873.33,
+      "ton": 10060.33,
+      "ttcoApp": 10060.33,
       "MaKhoRawList": [
         "16"
       ],
@@ -1120,10 +1120,10 @@
       "ma_than": "6a.1",
       "sourceFix": "",
       "TonDK": 11915.06,
-      "NhapTK": 4533.0,
+      "NhapTK": 4423.0,
       "XuatTK": 10990.05,
-      "ton": 5458.01,
-      "ttcoApp": 5458.01,
+      "ton": 5348.01,
+      "ttcoApp": 5348.01,
       "MaKhoRawList": [
         "23"
       ],
@@ -1198,10 +1198,10 @@
       "ma_than": "6A.1",
       "sourceFix": "",
       "TonDK": 10875.58,
-      "NhapTK": 4482.0,
+      "NhapTK": 4592.0,
       "XuatTK": 15376.31,
-      "ton": -18.73,
-      "ttcoApp": -18.73,
+      "ton": 91.27,
+      "ttcoApp": 91.27,
       "MaKhoRawList": [
         "25"
       ],
@@ -1224,10 +1224,10 @@
       "ma_than": "b32d",
       "sourceFix": "",
       "TonDK": 6492.16,
-      "NhapTK": 16583.59,
+      "NhapTK": 16683.59,
       "XuatTK": 17538.0,
-      "ton": 5537.75,
-      "ttcoApp": 5537.75,
+      "ton": 5637.75,
+      "ttcoApp": 5637.75,
       "MaKhoRawList": [
         "29"
       ],
@@ -1615,9 +1615,9 @@
       "sourceFix": "",
       "TonDK": 7444.59,
       "NhapTK": 0.0,
-      "XuatTK": 7344.59,
-      "ton": 100.0,
-      "ttcoApp": 100.0,
+      "XuatTK": 7444.59,
+      "ton": 0.0,
+      "ttcoApp": 0.0,
       "MaKhoRawList": [
         "36"
       ],
@@ -1666,10 +1666,10 @@
       "ma_than": "NHK.351",
       "sourceFix": "KHO39_NHK_DETAIL",
       "TonDK": 0.0,
-      "NhapTK": 5101.09,
+      "NhapTK": 5039.76,
       "XuatTK": 4986.82,
-      "ton": 114.27,
-      "ttcoApp": 114.27,
+      "ton": 52.94,
+      "ttcoApp": 52.94,
       "MaKhoRawList": [
         "28"
       ],
