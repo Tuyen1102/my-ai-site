@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-26 08:00:14",
+    "updatedAt": "2026-12-26 11:00:29",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -329,9 +329,9 @@
       "KhoApp": "UNMAPPED_K06",
       "CoalApp": "Cám 6A.1 (sấy)",
       "TonDK": 0.0,
-      "NhapTK": 43174.48,
+      "NhapTK": 44743.48,
       "XuatTK": 0.0,
-      "TonCK": 43174.48,
+      "TonCK": 44743.48,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -343,9 +343,9 @@
       "KhoApp": "UNMAPPED_K06",
       "CoalApp": "Cám 6a.1",
       "TonDK": 0.0,
-      "NhapTK": 3313.0,
+      "NhapTK": 3370.0,
       "XuatTK": 0.0,
-      "TonCK": 3313.0,
+      "TonCK": 3370.0,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -357,9 +357,9 @@
       "KhoApp": "UNMAPPED_K06",
       "CoalApp": "Cám đá",
       "TonDK": 0.0,
-      "NhapTK": 19412.86,
+      "NhapTK": 20427.35,
       "XuatTK": 0.0,
-      "TonCK": 19412.86,
+      "TonCK": 20427.35,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -371,8 +371,8 @@
       "KhoApp": "UNMAPPED_K07",
       "CoalApp": "Than NK (Nam Phi - Tầu MV CAPTAIN ANTONIS)",
       "TonDK": 0.0,
-      "NhapTK": 2235.08,
-      "XuatTK": 2235.08,
+      "NhapTK": 5276.32,
+      "XuatTK": 5276.32,
       "TonCK": 0.0,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
@@ -413,9 +413,9 @@
       "KhoApp": "UNMAPPED_K17",
       "CoalApp": "Cục don 8C",
       "TonDK": 0.0,
-      "NhapTK": 5905.0,
+      "NhapTK": 6468.0,
       "XuatTK": 0.0,
-      "TonCK": 5905.0,
+      "TonCK": 6468.0,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -441,9 +441,9 @@
       "KhoApp": "UNMAPPED_k06",
       "CoalApp": "Than nguyên khai",
       "TonDK": 0.0,
-      "NhapTK": 25200.42,
-      "XuatTK": 11558.47,
-      "TonCK": 13641.95,
+      "NhapTK": 25356.8,
+      "XuatTK": 12188.47,
+      "TonCK": 13168.33,
       "TonCK_CDOTHAN": 170.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -455,9 +455,9 @@
       "KhoApp": "UNMAPPED_k17",
       "CoalApp": "Than nguyên khai",
       "TonDK": 0.0,
-      "NhapTK": 108112.0,
-      "XuatTK": 108116.8,
-      "TonCK": -4.8,
+      "NhapTK": 114764.0,
+      "XuatTK": 114769.25,
+      "TonCK": -5.25,
       "TonCK_CDOTHAN": 0.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
@@ -469,9 +469,9 @@
       "KhoApp": "UNMAPPED_k59",
       "CoalApp": "Cám 6b.1",
       "TonDK": -102.0,
-      "NhapTK": 214536.0,
-      "XuatTK": 213661.0,
-      "TonCK": 773.0,
+      "NhapTK": 222184.0,
+      "XuatTK": 221276.0,
+      "TonCK": 806.0,
       "TonCK_CDOTHAN": 677.0,
       "Flags": [
         "UNMAPPED_OR_BLOCKED_KHO"
