@@ -3,7 +3,7 @@
   "meta": {
     "version": "V23_DB_REBUILD_V21_1_KHO35_5T4_FIX",
     "source": "TTCO_DB_REBUILD_V21_1",
-    "updatedAt": "2026-12-28 11:00:29",
+    "updatedAt": "2026-12-29 08:00:20",
     "period": {
       "NamHT": 2026,
       "ThangTu": 12,
@@ -392,10 +392,10 @@
       "ma_than": "NHK.356",
       "sourceFix": "",
       "TonDK": 0.0,
-      "NhapTK": 9751.45,
+      "NhapTK": 6710.21,
       "XuatTK": 0.0,
-      "ton": 9751.45,
-      "ttcoApp": 9751.45,
+      "ton": 6710.21,
+      "ttcoApp": 6710.21,
       "MaKhoRawList": [
         "07"
       ],
@@ -842,10 +842,10 @@
       "ma_than": "6A.1",
       "sourceFix": "",
       "TonDK": 0.0,
-      "NhapTK": 12476.0,
+      "NhapTK": 12545.0,
       "XuatTK": 12466.0,
-      "ton": 10.0,
-      "ttcoApp": 10.0,
+      "ton": 79.0,
+      "ttcoApp": 79.0,
       "MaKhoRawList": [
         "15"
       ],
@@ -2064,10 +2064,10 @@
       "ma_than": "B5.01",
       "sourceFix": "",
       "TonDK": 6001.75,
-      "NhapTK": 38914.0,
-      "XuatTK": 43957.37,
-      "ton": 958.38,
-      "ttcoApp": 958.38,
+      "NhapTK": 38866.0,
+      "XuatTK": 44867.98,
+      "ton": -0.23,
+      "ttcoApp": -0.23,
       "MaKhoRawList": [
         "60"
       ],
